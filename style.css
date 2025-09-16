@@ -1,0 +1,341 @@
+*{
+    margin: 0;
+    padding: 0;
+     font-family: "Open Sans", sans-serif;
+     
+}
+
+.bg-image{
+    height: 100%;
+    width: 100vw;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.navbar {
+  display: flex;
+  justify-content: space-evenly;
+  
+}
+
+.nav-link {
+  
+  white-space: nowrap;
+}
+
+.nav-link:hover{
+    color: orange !important;
+    
+    transition: 0.5s !important;
+}
+    
+    .nav-item.dropdown:hover .dropdown-menu {
+      display: block;
+      margin-top: 0;
+    }
+
+    
+    .dropdown-menu {
+      border: none;
+      border-radius: 0;
+      padding: 0; 
+      min-width: 250px;
+    }
+
+    .dropdown-menu .dropdown-item {
+      padding: 15px 20px;
+      font-weight: bold;
+      text-transform: uppercase;
+      color: #f7941d;  
+      border-bottom: 1px solid #eee; 
+      background: #fff;
+    }
+
+    .dropdown-menu .dropdown-item:hover {
+      color: #000;  
+      background: #fff; 
+    }
+
+
+   
+    .hero {
+      
+      position: absolute;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 0 5%;
+      margin-top: 20px;
+      margin-left: 100px;
+    }
+
+  
+    .hero h1 {
+        font-family: 'Times New Roman', Times, serif;
+      font-size: 3rem;
+      font-weight: 600;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      font-family: 'Times New Roman', Times, serif;
+      font-weight: bold;
+    }
+
+    /* Search box */
+.search-box{
+    margin-top: 25px;
+}
+
+    .search-box button {
+      background: rgb(27, 26, 26);
+      color: white;
+      border: none;
+      margin-left: 25px;
+      height: 60px;
+      width: 90px;
+      padding: 10px 20px;
+      transition: background 0.3s;
+    }
+.poster{
+    position:relative;
+    height: 50%;
+    width: 50%;
+    margin-top: 40%;
+    margin-left: 25%;
+}
+
+.three{
+    margin-top: 5%;
+}
+.three h3{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    font-size: 3vh;
+}
+.three h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 5vh;
+    margin-top: 20px;
+}
+.three p{
+    margin-top: 5%;
+}
+.three button:hover{
+    background-color: #f7941d !important;
+}
+
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      color: #333;
+      gap: 10px; 
+    }
+
+    .divider hr {
+      width: 40px; 
+      border: none;
+      border-top: 2px solid rgb(4, 4, 4);
+    }
+
+  .ps{
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 2%;
+    
+  }
+.ps .card {
+  background-color: #f0f0f0; 
+  overflow: hidden; 
+  border: none;
+  position: relative;
+  transition: transform 0.3s ease;
+  height: 40vh;
+}
+
+.ps .card img {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.ps .card a::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0); 
+  transition: background-color 0.3s ease;
+  z-index: 2;
+  pointer-events: none; 
+}
+
+.ps .card :hover img {
+  transform: scale(1.05); 
+}
+
+.ps .card :hover::after {
+  background-color: rgba(255, 255, 255, 0.3); 
+}
+
+
+ .ps a{
+    text-decoration: none;
+    color: black;}
+
+    .ps a:hover{
+        color: #f7941d;
+    }
+
+.hp .card{
+    border: none;
+    box-shadow: none;
+
+}
+.hp{
+    margin: 2% 12% 2% 12%;
+    
+}
+.hp h3 a{
+    text-decoration: none;
+    color: black;
+    font-size: 4vh;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-weight: 500;
+}
+
+
+ .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 5%;
+    }
+
+    .social-icons a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #ccc;  
+      color: white;
+      font-size: 24px;
+      transition: 0.3s ease;
+    }
+
+ 
+    .social-icons a.facebook:hover {
+      background: black; 
+    }
+
+   
+    .social-icons a.instagram:hover {
+      background:black;
+    }
+
+
+    
+      .zoom-text {
+      font-size: 40px;
+      font-weight: 500;
+      font-family: 'Times New Roman', Times, serif;
+      text-align: center;
+      margin-top: 10%;
+    }
+
+    .zoom-text span {
+      display: inline-block;
+      animation: zoomInwards 3s ease-in-out infinite;
+    }
+
+    @keyframes zoomInwards {
+      0% {
+        transform: scale(1);
+        color: white;
+      }
+      20% {
+        transform: scale(0.9); 
+        color: orange;
+      }
+      60% {
+        transform: scale(0.6); 
+        color: orange;
+      }
+      100% {
+        transform: scale(1); 
+        color: white;
+      }
+    }
+
+
+
+.des .card-img {
+  border-radius: 0 !important; 
+  
+}
+
+    .destination card-img {
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(70%);
+    }
+    .destination card-img-overlay {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+.about {
+  position: relative;
+  height: 80vh;
+  overflow: hidden;
+}
+
+.about::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: url('https://images.pexels.com/photos/994605/pexels-photo-994605.jpeg?cs=srgb&dl=beach-clouds-daytime-994605.jpg&fm=jpg') center/cover no-repeat;
+  filter: blur(9px);  
+  transform: scale(1.1); 
+  z-index: -1;
+}
+.about::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(255, 255, 255, 0.6); 
+  z-index: -1;
+}
+
+.about .card {
+  position: relative;
+  z-index: 1;
+  height: 45vh;
+  padding: 5%;
+  margin-top: 7%;
+}
+.about .card-title a{
+    color:#f7941d ;
+    text-decoration: none;
+    font-size: 3vh;
+    font-family: 'Times New Roman', Times, serif;
+}
+.about p{
+    line-height: 25px;
+    margin-top: 5%;
+}
